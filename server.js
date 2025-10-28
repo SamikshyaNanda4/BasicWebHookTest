@@ -26,7 +26,7 @@ app.post("/webhook",(req,res)=>{
         data,
         timestamp,
         recievedAt:new Date().toISOString()
-    }
+    }  
 
     webhookData.push(webhookEvent);
     console.log(`Webhooks event->${event} stored in webhookData`)
