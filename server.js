@@ -108,7 +108,7 @@ async function  notifySubscribers(event,data){
         if(sub.events.includes('*') || sub.events.includes(event)){
             try{
                 console.log(`Notifying ${sub.webhookUrl} about ${event}`)
-                //ACTUAL AXIOS CALL
+                //ACTUAL AXIOS CALL HERE
                 const response=await axios.post(sub.webhookUrl,eventPayload,{
                     timeout:5000,//5 sec timeout,
                     headers:{
