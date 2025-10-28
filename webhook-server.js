@@ -24,7 +24,7 @@ function processWebhook(event, data) {
   }
 }
 
-app.post('/recieve-webhook',(req,res)=>{
+app.post('/receive-webhook',(req,res)=>{
 
     console.log(`External Service Recieved webhook!`)
 
@@ -57,7 +57,7 @@ app.post("/send-to-main",async(req,res)=>{
     const {
         event='user.created',
         data={userId:123,name:'John Doe'},
-        mainServerUrl='http://localhost:3000/webhook'
+        mainServerUrl='http://localhost:3003/webhook'
     }=req.body;
 
     try{

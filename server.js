@@ -105,7 +105,7 @@ async function  notifySubscribers(event,data){
 
     const results=[];
     for(const sub of subscribers){
-        if(sub.events.includes['*'] || sub.events.includes(event)){
+        if(sub.events.includes('*') || sub.events.includes(event)){
             try{
                 console.log(`Notifying ${sub.webhookUrl} about ${event}`)
                 //ACTUAL AXIOS CALL
@@ -127,7 +127,7 @@ async function  notifySubscribers(event,data){
 
 
             }catch(error){
-                console.error(`❌ Failed to notify ${subscriber.webhookUrl}:`, error.message);
+                console.error(`❌ Failed to notify ${sub.webhookUrl}:`, error.message);
         
                 results.push({
                 subscriber: sub.webhookUrl,
